@@ -1,0 +1,9 @@
+PLAGIARISM REPORT
+----------------------------------------
+
+Similarity: 66.67%
+
+Matched Sentences:
+
+- python is a powerful language
+- algorithms solve problems
